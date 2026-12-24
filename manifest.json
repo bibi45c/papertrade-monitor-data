@@ -1,15 +1,15 @@
 {
   "checkpoint": {
     "d1Count": null,
-    "d1LatestAt": 1797985620000,
+    "d1LatestAt": 1798072020000,
     "d1OldestAt": 1791644880000,
     "fetchedCount": 2888,
-    "matchedCount": 71378,
-    "sha256": "4596ff928ef8815db4c4b5e9eb4d1532766e8a2ca048f52424c118e3a2ed3684",
-    "windowAfter": 1797812340000,
+    "matchedCount": 72818,
+    "sha256": "ea814acb6dc5cdacb55e843c3a3e50bbe37cb8e38d75625d4ff2944e6c68015f",
+    "windowAfter": 1797898740000,
     "windowCount": 2888
   },
-  "count": 71378,
+  "count": 72818,
   "firstAt": 1791644880000,
   "gaps": [
     {
@@ -873,8 +873,8 @@
       "missingMinutes": 2
     }
   ],
-  "lastAt": 1797985620000,
-  "sha256": "4596ff928ef8815db4c4b5e9eb4d1532766e8a2ca048f52424c118e3a2ed3684",
+  "lastAt": 1798072020000,
+  "sha256": "ea814acb6dc5cdacb55e843c3a3e50bbe37cb8e38d75625d4ff2944e6c68015f",
   "shards": [
     {
       "count": 52,
@@ -7097,9 +7097,129 @@
       "sha256": "c2e1f313f36227f1b422ced36bf6ea465ae0a6e13ec6ef0b59c5aa5d8df950e5"
     },
     {
-      "count": 28,
+      "count": 60,
       "path": "snapshots/2026/12/23/00.jsonl.gz",
-      "sha256": "414eea27e1375ff9494f9daea81217caef09094fd579a14a7e685efb8b370253"
+      "sha256": "0901a3f311c53a32dda0d85e40f45b300819170049c9f27072dfcae8d65357b5"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/01.jsonl.gz",
+      "sha256": "a39a5c4598238b5fc3d8cac16484133cdc8a5999ed2a83a57bebd386797465c9"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/02.jsonl.gz",
+      "sha256": "b967971916827d5e5d71ef7bc7bf50f6b96957027edb19e1e77bbe0ab84b9da3"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/03.jsonl.gz",
+      "sha256": "31cd2f04a94db9c60cef6bba293af17e2dad7a64e5d496ffc66d216ace4a0469"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/04.jsonl.gz",
+      "sha256": "a6fde5ec8ec0f2962032446b296a30d1d7ff4325c2147b3ade5deedda05a43e1"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/05.jsonl.gz",
+      "sha256": "cb1be965c9094437c28eea9521ad0d716bba067f9d65ffa4842d67316440f579"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/06.jsonl.gz",
+      "sha256": "94374b2bf5e9258408df393bdda9d269f73cdebca81eb1ce6d5669ed9c25652f"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/07.jsonl.gz",
+      "sha256": "4a5b5feeffbabbb5c58625f8bfc0fe7520133242dbff110a9a688f158fa12703"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/08.jsonl.gz",
+      "sha256": "cf5d39e9e6c5b8c27a6c3e8e03095b050582e1b942df5b9c9f1a08479a8c87b1"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/09.jsonl.gz",
+      "sha256": "74a757179d22ce088987241e09d91ec6e2f5ed0a314b4ab79c52614461678657"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/10.jsonl.gz",
+      "sha256": "d97a694c582b68d63a923152ff67b3f39fff7c7b62b91bc78d68140a36fb3bbc"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/11.jsonl.gz",
+      "sha256": "e045ac39ab6efce39729c8b42d19610f48d8d00d77809073ab3eabf1b0945149"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/12.jsonl.gz",
+      "sha256": "e43672a6dc912c2ad62e4e1320ef0c88bed5a0c34498cf56fe309c52e2ee0afd"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/13.jsonl.gz",
+      "sha256": "32a48d79b7a1336c5f1a2fdf73fbf9fff4d944a51be693e704909314a01d72cd"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/14.jsonl.gz",
+      "sha256": "d3a0f60a2ff55e6a9bc73268e38c8509ac8ba07ac3fcff1111c0f2ccac5be3cc"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/15.jsonl.gz",
+      "sha256": "9c1def6b2cd72e3cf831ee565647e4311367b9af7e432e6c7eec1482da31b615"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/16.jsonl.gz",
+      "sha256": "278b237741fd1d24c03475f2cd02c6dedd1a71393a56a0501510a89cbfc78a6f"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/17.jsonl.gz",
+      "sha256": "6ce73fb42b985559354f23f87333306cd5818d487e6d36f1dce12cb8bc48c0be"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/18.jsonl.gz",
+      "sha256": "84f98ee348ce7fb27a539679a3ee8fb8932f3a9aef60ceca76e6e3e0c5cd2019"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/19.jsonl.gz",
+      "sha256": "7d1ed446e7fded7255232481b77dad38a5a5fb5967d49774821916ff4d3b6281"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/20.jsonl.gz",
+      "sha256": "973aae7c4209cfabfe0d99315ba105354ec8796d7a79f03af8a738620e4f13db"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/21.jsonl.gz",
+      "sha256": "044d6438237011e745f2a2470057742abd98a5b4555e4f21b2ff20671708375d"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/22.jsonl.gz",
+      "sha256": "2e8bd5dba91fa65fffdaf4a7a6caeedf87f2f41ef7acb08d7eb730550ae2773c"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/23/23.jsonl.gz",
+      "sha256": "2a34aa4e02b77c8069ab7e30fb28c55dc5c1108effc35abe4d65dfd25e9e58e0"
+    },
+    {
+      "count": 28,
+      "path": "snapshots/2026/12/24/00.jsonl.gz",
+      "sha256": "c7d2335b76e39de12c651220b879da9e924d0dfbd219a09425f1c674418d1e5f"
     }
   ],
   "source": "https://papertrade-monitor.papertrade-monitor.workers.dev/api/archive",
@@ -7108,20 +7228,20 @@
     "book_ETH": 47,
     "book_HYPE": 3,
     "context": 41,
-    "executionQueue": 1955,
-    "governance": 3620,
-    "jumps": 70614,
+    "executionQueue": 2090,
+    "governance": 3625,
+    "jumps": 72054,
     "paperActivity": 14,
     "paperBbo": 678,
     "protocolHistory": 23,
-    "queue": 16,
-    "summary": 8,
+    "queue": 859,
+    "summary": 851,
     "tokenomics": 9,
-    "traderBook": 952,
+    "traderBook": 988,
     "trading": 470
   },
   "sourceMissing": {
-    "book_HYPE": 67965,
+    "book_HYPE": 69405,
     "executionQueue": 61,
     "governance": 1059,
     "jumps": 764,
