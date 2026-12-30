@@ -1,15 +1,15 @@
 {
   "checkpoint": {
     "d1Count": null,
-    "d1LatestAt": 1798590420000,
+    "d1LatestAt": 1798602780000,
     "d1OldestAt": 1791644880000,
-    "fetchedCount": 2888,
-    "matchedCount": 81458,
-    "sha256": "83a8f696fce23eef51a442e2b1805184ea01382bddc0f8dfa9dadcb2c19bc442",
-    "windowAfter": 1798417140000,
-    "windowCount": 2888
+    "fetchedCount": 2884,
+    "matchedCount": 81664,
+    "sha256": "3ce701b7de19fa04c6330363ffdd0aa44b39d3669a049bde52d6e456aa901d56",
+    "windowAfter": 1798429740000,
+    "windowCount": 2884
   },
-  "count": 81458,
+  "count": 81664,
   "firstAt": 1791644880000,
   "gaps": [
     {
@@ -873,8 +873,8 @@
       "missingMinutes": 2
     }
   ],
-  "lastAt": 1798590420000,
-  "sha256": "83a8f696fce23eef51a442e2b1805184ea01382bddc0f8dfa9dadcb2c19bc442",
+  "lastAt": 1798602780000,
+  "sha256": "3ce701b7de19fa04c6330363ffdd0aa44b39d3669a049bde52d6e456aa901d56",
   "shards": [
     {
       "count": 52,
@@ -7937,9 +7937,24 @@
       "sha256": "58237e0316e520d99e76ce6865c63ffad4efbada251d366c82ad7e8ff5b07eb7"
     },
     {
-      "count": 28,
+      "count": 60,
       "path": "snapshots/2026/12/30/00.jsonl.gz",
-      "sha256": "85b25cb344bcc08c7fbeaf3a33f53104a4042d125d8ce86b7753ce0365c77407"
+      "sha256": "a19575505ffb3e0f760299cf1310cfdac0669ccdc0f65bf87fabb4fe6368f368"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/30/01.jsonl.gz",
+      "sha256": "90fe391f01a724e73e7af83e6b1d3a71f053c471bca20f8ec89dc7ae6351dc73"
+    },
+    {
+      "count": 60,
+      "path": "snapshots/2026/12/30/02.jsonl.gz",
+      "sha256": "bb9d1bade36dce70b4f14cc1e0af2519e4fb4b5f8f8b1c9087b2e4225704f21b"
+    },
+    {
+      "count": 54,
+      "path": "snapshots/2026/12/30/03.jsonl.gz",
+      "sha256": "e1ef266a7c7e67df2cf7e30b1e151a417165f706861ad6cc8e2331d40f43e13c"
     }
   ],
   "source": "https://papertrade-monitor.papertrade-monitor.workers.dev/api/archive",
@@ -7948,20 +7963,20 @@
     "book_ETH": 51,
     "book_HYPE": 3,
     "context": 43,
-    "executionQueue": 3188,
+    "executionQueue": 3215,
     "governance": 3840,
-    "jumps": 80694,
+    "jumps": 80900,
     "paperActivity": 14,
     "paperBbo": 680,
     "protocolHistory": 23,
-    "queue": 9499,
-    "summary": 9491,
+    "queue": 9705,
+    "summary": 9697,
     "tokenomics": 10,
-    "traderBook": 1332,
+    "traderBook": 1333,
     "trading": 470
   },
   "sourceMissing": {
-    "book_HYPE": 78045,
+    "book_HYPE": 78251,
     "executionQueue": 61,
     "governance": 1059,
     "jumps": 764,
