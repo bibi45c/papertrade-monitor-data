@@ -1,15 +1,15 @@
 {
   "checkpoint": {
     "d1Count": null,
-    "d1LatestAt": 1798602780000,
+    "d1LatestAt": 1798602840000,
     "d1OldestAt": 1791644880000,
-    "fetchedCount": 2884,
-    "matchedCount": 81664,
-    "sha256": "3ce701b7de19fa04c6330363ffdd0aa44b39d3669a049bde52d6e456aa901d56",
-    "windowAfter": 1798429740000,
-    "windowCount": 2884
+    "fetchedCount": 2881,
+    "matchedCount": 81665,
+    "sha256": "742c12a2e81c78f17b2909e6a80d88db4850af44ce52b841208d6e2e324486d3",
+    "windowAfter": 1798429980000,
+    "windowCount": 2881
   },
-  "count": 81664,
+  "count": 81665,
   "firstAt": 1791644880000,
   "gaps": [
     {
@@ -873,8 +873,8 @@
       "missingMinutes": 2
     }
   ],
-  "lastAt": 1798602780000,
-  "sha256": "3ce701b7de19fa04c6330363ffdd0aa44b39d3669a049bde52d6e456aa901d56",
+  "lastAt": 1798602840000,
+  "sha256": "742c12a2e81c78f17b2909e6a80d88db4850af44ce52b841208d6e2e324486d3",
   "shards": [
     {
       "count": 52,
@@ -7952,9 +7952,9 @@
       "sha256": "bb9d1bade36dce70b4f14cc1e0af2519e4fb4b5f8f8b1c9087b2e4225704f21b"
     },
     {
-      "count": 54,
+      "count": 55,
       "path": "snapshots/2026/12/30/03.jsonl.gz",
-      "sha256": "e1ef266a7c7e67df2cf7e30b1e151a417165f706861ad6cc8e2331d40f43e13c"
+      "sha256": "2fb04df9a5edb74dfff09d9a6a960153af3cd32851dfa6b7012d412c04018dcf"
     }
   ],
   "source": "https://papertrade-monitor.papertrade-monitor.workers.dev/api/archive",
@@ -7965,18 +7965,18 @@
     "context": 43,
     "executionQueue": 3215,
     "governance": 3840,
-    "jumps": 80900,
+    "jumps": 80901,
     "paperActivity": 14,
     "paperBbo": 680,
     "protocolHistory": 23,
-    "queue": 9705,
-    "summary": 9697,
+    "queue": 9706,
+    "summary": 9698,
     "tokenomics": 10,
     "traderBook": 1333,
     "trading": 470
   },
   "sourceMissing": {
-    "book_HYPE": 78251,
+    "book_HYPE": 78252,
     "executionQueue": 61,
     "governance": 1059,
     "jumps": 764,
